@@ -1,0 +1,42 @@
+{
+  "name": "mouse-trail-be",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "WebSocket game backend for mouse trail shape detection game",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/server.js",
+    "dev": "tsc && nodemon dist/server.js",
+    "dev:watch": "tsc --watch & nodemon dist/server.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "websocket",
+    "game",
+    "express",
+    "socket.io",
+    "multiplayer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "flexsearch": "^0.8.212",
+    "redis": "^4.7.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "nodemon": "^3.1.11",
+    "prettier": "^3.7.3",
+    "typescript": "^5.9.3"
+  }
+}
